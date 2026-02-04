@@ -1,0 +1,19 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environments
+env/
+venv/
+.venv/
+
+# Models
+*.pkl
+*.joblib
