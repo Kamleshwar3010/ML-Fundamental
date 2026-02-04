@@ -19,7 +19,6 @@ This repository is designed for **learning, revision, and portfolio building**.
 
 ## Algorithms Covered
 
-> Update this section as new algorithms are added.
 
 ### Regression
 - [x] Simple Linear Regression (OLS – from scratch)
@@ -44,11 +43,12 @@ This repository is designed for **learning, revision, and portfolio building**.
 
 ## Repository Structure
 ML-Fundamentals/
-│
+│ ├── ReadME
+| ├── requirments.txt
 ├── Linear_Regression/
 │ ├── notebooks / scripts
 │ ├── datasets
-| ├── readme
+| ├── ReadME
 
 
 ---
